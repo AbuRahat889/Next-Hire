@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "https://lucky-tarsier-c4b37e.netlify.app/?lang=en",
+        "type":301
+      }
+    ]
+  }
+}

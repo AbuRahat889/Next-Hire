@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#sidebar a.active,
+#sidebar2 a.active {
+  @apply font-semibold border-b border-primary;
+}
+
+body {
+  @apply font-open-sans select-none;
+}
